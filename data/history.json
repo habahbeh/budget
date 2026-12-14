@@ -1,0 +1,1182 @@
+{
+ "meta": {
+  "title": "السلسلة التاريخية للموازنة العامة",
+  "unit": "دينار أردني (حُوّلت الأرقام المنشورة بالألف دينار)",
+  "source": "جدول (6) خلاصة الموازنة العامة في جداول الموازنة لكل سنة",
+  "method": "الفعلي من جداول السنة +2، والقانون وإعادة التقدير من جداول السنة +1",
+  "actual_years": [
+   2010,
+   2025
+  ],
+  "gaps_actual": [],
+  "labels": {
+   "domestic": "الإيرادات المحلية",
+   "tax": "الإيرادات الضريبية",
+   "nontax": "الإيرادات غير الضريبية",
+   "grants": "المنح الخارجية",
+   "revenue": "الإيرادات العامة",
+   "current": "النفقات الجارية",
+   "capital": "النفقات الرأسمالية",
+   "expenditure": "النفقات العامة",
+   "pensions": "التقاعد والتعويضات",
+   "interest": "فوائد الدين العام",
+   "deficit_after": "العجز بعد المنح",
+   "deficit_before": "العجز قبل المنح"
+  }
+ },
+ "years": {
+  "2010": {
+   "actual": {
+    "values": {
+     "domestic": 4261007000,
+     "tax": 2985976000,
+     "nontax": 1275031000,
+     "grants": 401793000,
+     "revenue": 4662800000,
+     "current": 4746607000,
+     "pensions": 744675000,
+     "interest": 397586000,
+     "capital": 961418000,
+     "expenditure": 5708024000,
+     "deficit_after": -1045224000,
+     "deficit_before": -1447017000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.6,
+     "deficit_before": -7.7
+    },
+    "source": "2012: 2012/M6.xls"
+   },
+   "law": {
+    "values": {
+     "domestic": 4695085000,
+     "tax": 3125459000,
+     "nontax": 1569626000,
+     "grants": 430000000,
+     "revenue": 5125085000,
+     "current": 4942623000,
+     "pensions": 755000000,
+     "interest": 470000000,
+     "capital": 1027569000,
+     "expenditure": 5970192000,
+     "deficit_after": -845107000,
+     "deficit_before": -1275107000
+    },
+    "gdp_pct": {
+     "deficit_after": -4.8,
+     "deficit_before": -7.2
+    },
+    "source": "2011: law_pdf/2011/main-tables.pdf"
+   },
+   "reest": {
+    "values": {
+     "domestic": 4421659000,
+     "tax": 3075014000,
+     "nontax": 1346645000,
+     "grants": 430000000,
+     "revenue": 4851659000,
+     "current": 4885695000,
+     "pensions": 750000000,
+     "interest": 456650000,
+     "capital": 988805000,
+     "expenditure": 5874500000,
+     "deficit_after": -1022841000,
+     "deficit_before": -1452841000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.3,
+     "deficit_before": -7.5
+    },
+    "source": "2011: law_pdf/2011/main-tables.pdf"
+   }
+  },
+  "2011": {
+   "actual": {
+    "values": {
+     "domestic": 4198870000,
+     "tax": 3062197000,
+     "nontax": 1136673000,
+     "grants": 1215017000,
+     "revenue": 5413887000,
+     "current": 5739560000,
+     "pensions": 861889000,
+     "interest": 429574000,
+     "capital": 1057111000,
+     "expenditure": 6796671000,
+     "deficit_after": -1382784000,
+     "deficit_before": -2597801000
+    },
+    "gdp_pct": {
+     "deficit_after": -6.8,
+     "deficit_before": -12.7
+    },
+    "source": "2013: 2013/جداول الموازنة اكسل/MIN/6.xls"
+   },
+   "law": {
+    "values": {
+     "domestic": 4768702000,
+     "tax": 3367353000,
+     "nontax": 1401349000,
+     "grants": 1024000000,
+     "revenue": 5792702000,
+     "current": 5870346000,
+     "pensions": 858000000,
+     "interest": 489000000,
+     "capital": 1082697000,
+     "expenditure": 6953043000,
+     "deficit_after": -1160341000,
+     "deficit_before": -2184341000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.5,
+     "deficit_before": -10.4
+    },
+    "source": "2012: 2012/M6.xls"
+   },
+   "reest": {
+    "values": {
+     "domestic": 4388695000,
+     "tax": 3111687000,
+     "nontax": 1277008000,
+     "grants": 1196000000,
+     "revenue": 5584695000,
+     "current": 5837064000,
+     "pensions": 843000000,
+     "interest": 489000000,
+     "capital": 1012377000,
+     "expenditure": 6849441000,
+     "deficit_after": -1264746000,
+     "deficit_before": -2460746000
+    },
+    "gdp_pct": {
+     "deficit_after": -6.2,
+     "deficit_before": -12.1
+    },
+    "source": "2012: 2012/M6.xls"
+   }
+  },
+  "2012": {
+   "actual": {
+    "values": {
+     "domestic": 4726984000,
+     "tax": 3351445000,
+     "nontax": 1375539000,
+     "grants": 327317000,
+     "revenue": 5054301000,
+     "current": 6202888000,
+     "pensions": 982388000,
+     "interest": 582995000,
+     "capital": 675420000,
+     "expenditure": 6878308000,
+     "deficit_after": -1824008000,
+     "deficit_before": -2151324000
+    },
+    "gdp_pct": {
+     "deficit_after": -8.3,
+     "deficit_before": -9.8
+    },
+    "source": "2014: law_pdf/2014/main-tables.pdf"
+   },
+   "law": {
+    "values": {
+     "domestic": 4940000000,
+     "tax": 3547126000,
+     "nontax": 1392874000,
+     "grants": 941000000,
+     "revenue": 5881000000,
+     "current": 6643830000,
+     "pensions": 1017000000,
+     "interest": 584000000,
+     "capital": 1000660000,
+     "expenditure": 7644490000,
+     "deficit_after": -1763490000,
+     "deficit_before": -2704490000
+    },
+    "gdp_pct": {
+     "deficit_after": -7.9,
+     "deficit_before": -12.2
+    },
+    "source": "2013: 2013/جداول الموازنة اكسل/MIN/6.xls"
+   },
+   "reest": {
+    "values": {
+     "domestic": 4753000000,
+     "tax": 3440000000,
+     "nontax": 1313000000,
+     "grants": 620000000,
+     "revenue": 5373000000,
+     "current": 6340713000,
+     "pensions": 1007000000,
+     "interest": 584000000,
+     "capital": 705366000,
+     "expenditure": 7046079000,
+     "deficit_after": -1673079000,
+     "deficit_before": -2293079000
+    },
+    "gdp_pct": {
+     "deficit_after": -7.6,
+     "deficit_before": -10.4
+    },
+    "source": "2013: 2013/جداول الموازنة اكسل/MIN/6.xls"
+   }
+  },
+  "2013": {
+   "actual": {
+    "values": {
+     "domestic": 5119813000,
+     "tax": 3652492000,
+     "nontax": 1467321000,
+     "grants": 639119000,
+     "revenue": 5758932000,
+     "current": 6056121000,
+     "pensions": 1046524000,
+     "interest": 736473000,
+     "capital": 1021033000,
+     "expenditure": 7077154000,
+     "deficit_after": -1318221000,
+     "deficit_before": -1957340000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.5,
+     "deficit_before": -8.2
+    },
+    "source": "2015: 2015/جدوال الموازنة اكسل/min/6.xls"
+   },
+   "law": {
+    "values": {
+     "domestic": 5296000000,
+     "tax": 3770000000,
+     "nontax": 1526000000,
+     "grants": 850000000,
+     "revenue": 6146000000,
+     "current": 6206790000,
+     "pensions": 1068000000,
+     "interest": 800000000,
+     "capital": 1248962000,
+     "expenditure": 7455752000,
+     "deficit_after": -1309752000,
+     "deficit_before": -2159752000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.4,
+     "deficit_before": -8.9
+    },
+    "source": "2014: law_pdf/2014/main-tables.pdf"
+   },
+   "reest": {
+    "values": {
+     "domestic": 5226037000,
+     "tax": 3714994000,
+     "nontax": 1511043000,
+     "grants": 981600000,
+     "revenue": 6207637000,
+     "current": 6154786000,
+     "pensions": 1060000000,
+     "interest": 800000000,
+     "capital": 1021112000,
+     "expenditure": 7175898000,
+     "deficit_after": -968261000,
+     "deficit_before": -1949861000
+    },
+    "gdp_pct": {
+     "deficit_after": -4.0,
+     "deficit_before": -8.1
+    },
+    "source": "2014: law_pdf/2014/main-tables.pdf"
+   }
+  },
+  "2014": {
+   "actual": {
+    "values": {
+     "domestic": 6031132000,
+     "tax": 4037180000,
+     "nontax": 1993952000,
+     "grants": 1236529000,
+     "revenue": 7267661000,
+     "current": 6713661000,
+     "pensions": 1115890000,
+     "interest": 925990000,
+     "capital": 1137485000,
+     "expenditure": 7851147000,
+     "deficit_after": -583486000,
+     "deficit_before": -1820015000
+    },
+    "gdp_pct": {
+     "deficit_after": -2.3,
+     "deficit_before": -7.2
+    },
+    "source": "2016: 2016/جداول الموازنة اكسل/min/6.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 5831000000,
+     "tax": 4077000000,
+     "nontax": 1754000000,
+     "grants": 1151000000,
+     "revenue": 6982000000,
+     "current": 6822378000,
+     "pensions": 1115000000,
+     "interest": 1064000000,
+     "capital": 1273999000,
+     "expenditure": 8096377000,
+     "deficit_after": -1114377000,
+     "deficit_before": -2265377000
+    },
+    "gdp_pct": {
+     "deficit_after": -4.3,
+     "deficit_before": -8.7
+    },
+    "source": "2015: 2015/جدوال الموازنة اكسل/min/6.xls"
+   },
+   "reest": {
+    "values": {
+     "domestic": 5764000000,
+     "tax": 3995000000,
+     "nontax": 1769000000,
+     "grants": 1169000000,
+     "revenue": 6933000000,
+     "current": 6728085000,
+     "pensions": 1110000000,
+     "interest": 1032600000,
+     "capital": 1116094000,
+     "expenditure": 7844179000,
+     "deficit_after": -911179000,
+     "deficit_before": -2080179000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.5,
+     "deficit_before": -8.1
+    },
+    "source": "2015: 2015/جدوال الموازنة اكسل/min/6.xls"
+   }
+  },
+  "2015": {
+   "actual": {
+    "values": {
+     "domestic": 5910101000,
+     "tax": 4096216000,
+     "nontax": 1813885000,
+     "grants": 886301000,
+     "revenue": 6796402000,
+     "current": 6624533000,
+     "pensions": 1162833000,
+     "interest": 914568000,
+     "capital": 1098397000,
+     "expenditure": 7722929000,
+     "deficit_after": -926527000,
+     "deficit_before": -1812828000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.5,
+     "deficit_before": -6.8
+    },
+    "source": "2017: 2017/جداول الموازنة اكسل/min/6.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 6280000000,
+     "tax": 4370000000,
+     "nontax": 1910000000,
+     "grants": 1128000000,
+     "revenue": 7408000000,
+     "current": 6701533000,
+     "pensions": 1165000000,
+     "interest": 963000000,
+     "capital": 1174853000,
+     "expenditure": 7876386000,
+     "deficit_after": -468386000,
+     "deficit_before": -1596386000
+    },
+    "gdp_pct": {
+     "deficit_after": -1.7,
+     "deficit_before": -5.8
+    },
+    "source": "2016: 2016/جداول الموازنة اكسل/min/6.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 6095100000,
+     "tax": 4231070000,
+     "nontax": 1864030000,
+     "grants": 731000000,
+     "revenue": 6826100000,
+     "current": 6645854000,
+     "pensions": 1165000000,
+     "interest": 963000000,
+     "capital": 1095658000,
+     "expenditure": 7741512000,
+     "deficit_after": -915412000,
+     "deficit_before": -1646412000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.4,
+     "deficit_before": -6.1
+    },
+    "source": "2016: 2016/جداول الموازنة اكسل/min/6.xlsx"
+   }
+  },
+  "2016": {
+   "actual": {
+    "values": {
+     "domestic": 6233770000,
+     "tax": 4254443000,
+     "nontax": 1979327000,
+     "grants": 835912000,
+     "revenue": 7069682000,
+     "current": 6919351000,
+     "pensions": 1212657000,
+     "interest": 835297000,
+     "capital": 1029266000,
+     "expenditure": 7948618000,
+     "deficit_after": -878936000,
+     "deficit_before": -1714848000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.2,
+     "deficit_before": -6.2
+    },
+    "source": "2018: 2018/جداول الموازنة اكسل/min/6.xls"
+   },
+   "law": {
+    "values": {
+     "domestic": 6775000000,
+     "tax": 4597000000,
+     "nontax": 2178000000,
+     "grants": 814000000,
+     "revenue": 7589000000,
+     "current": 7244634000,
+     "pensions": 1225000000,
+     "interest": 920000000,
+     "capital": 1251094000,
+     "expenditure": 8495728000,
+     "deficit_after": -906728000,
+     "deficit_before": -1720728000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.1,
+     "deficit_before": -6.0
+    },
+    "source": "2017: 2017/جداول الموازنة اكسل/min/6.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 6331000000,
+     "tax": 4336014000,
+     "nontax": 1994986000,
+     "grants": 897000000,
+     "revenue": 7228000000,
+     "current": 7157054000,
+     "pensions": 1225000000,
+     "interest": 919000000,
+     "capital": 1167878000,
+     "expenditure": 8324932000,
+     "deficit_after": -1096932000,
+     "deficit_before": -1993932000
+    },
+    "gdp_pct": {
+     "deficit_after": -4.0,
+     "deficit_before": -7.2
+    },
+    "source": "2017: 2017/جداول الموازنة اكسل/min/6.xlsx"
+   }
+  },
+  "2017": {
+   "actual": {
+    "values": {
+     "domestic": 6717392000,
+     "tax": 4343547000,
+     "nontax": 2373845000,
+     "grants": 707880000,
+     "revenue": 7425272000,
+     "current": 7113040000,
+     "pensions": 1277130000,
+     "interest": 856161000,
+     "capital": 1060202000,
+     "expenditure": 8173242000,
+     "deficit_after": -747970000,
+     "deficit_before": -1455850000
+    },
+    "gdp_pct": {
+     "deficit_after": -2.6,
+     "deficit_before": -5.0
+    },
+    "source": "2019: 2019/جداول الموازنة اكسل/Min/M6.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 7342000000,
+     "tax": 5201000000,
+     "nontax": 2141000000,
+     "grants": 777000000,
+     "revenue": 8119000000,
+     "current": 7595253000,
+     "pensions": 1290000000,
+     "interest": 985000000,
+     "capital": 1217282000,
+     "expenditure": 8812535000,
+     "deficit_after": -693535000,
+     "deficit_before": -1470535000
+    },
+    "gdp_pct": {
+     "deficit_after": -2.4,
+     "deficit_before": -5.0
+    },
+    "source": "2018: 2018/جداول الموازنة اكسل/min/6.xls"
+   },
+   "reest": {
+    "values": {
+     "domestic": 6880309000,
+     "tax": 4520000000,
+     "nontax": 2360309000,
+     "grants": 835000000,
+     "revenue": 7715309000,
+     "current": 7441823000,
+     "pensions": 1263000000,
+     "interest": 950000000,
+     "capital": 1025253000,
+     "expenditure": 8467076000,
+     "deficit_after": -751767000,
+     "deficit_before": -1586767000
+    },
+    "gdp_pct": {
+     "deficit_after": -2.6,
+     "deficit_before": -5.5
+    },
+    "source": "2018: 2018/جداول الموازنة اكسل/min/6.xls"
+   }
+  },
+  "2018": {
+   "actual": {
+    "values": {
+     "domestic": 6944940125,
+     "tax": 4535580153,
+     "nontax": 2409359972,
+     "grants": 894739772,
+     "revenue": 7839679897,
+     "current": 7619591054,
+     "pensions": 1331836003,
+     "interest": 1004419227,
+     "capital": 947711358,
+     "expenditure": 8567302412,
+     "deficit_after": -727622515,
+     "deficit_before": -1622362287
+    },
+    "gdp_pct": {
+     "deficit_after": -2.4,
+     "deficit_before": -5.4
+    },
+    "source": "2020: 2020/جداول 2020 اكسل بعد التعديل/وزارات/M6.xls"
+   },
+   "law": {
+    "values": {
+     "domestic": 7796000000,
+     "tax": 5145824000,
+     "nontax": 2650176000,
+     "grants": 700000000,
+     "revenue": 8496000000,
+     "current": 7865972000,
+     "pensions": 1321000000,
+     "interest": 1020000000,
+     "capital": 1153371000,
+     "expenditure": 9019343000,
+     "deficit_after": -523343000,
+     "deficit_before": -1223343000
+    },
+    "gdp_pct": {
+     "deficit_after": -1.7,
+     "deficit_before": -4.1
+    },
+    "source": "2019: 2019/جداول الموازنة اكسل/Min/M6.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 6975425000,
+     "tax": 4550845000,
+     "nontax": 2424580000,
+     "grants": 915000000,
+     "revenue": 7890425000,
+     "current": 7683809000,
+     "pensions": 1321000000,
+     "interest": 1012000000,
+     "capital": 1020091000,
+     "expenditure": 8703900000,
+     "deficit_after": -813475000,
+     "deficit_before": -1728475000
+    },
+    "gdp_pct": {
+     "deficit_after": -2.7,
+     "deficit_before": -5.8
+    },
+    "source": "2019: 2019/جداول الموازنة اكسل/Min/M6.xlsx"
+   }
+  },
+  "2019": {
+   "actual": {
+    "values": {
+     "domestic": 6965863406,
+     "tax": 4680718032,
+     "nontax": 2285145374,
+     "grants": 788447226,
+     "revenue": 7754310632,
+     "current": 7897212249,
+     "pensions": 1369900001,
+     "interest": 1113383153,
+     "capital": 915482465,
+     "expenditure": 8812694714,
+     "deficit_after": -1058384082,
+     "deficit_before": -1846831308
+    },
+    "gdp_pct": {
+     "deficit_after": -3.3,
+     "deficit_before": -5.8
+    },
+    "source": "2021: 2021/جداول إكسل 2021/الوزارات/M6.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 8009926000,
+     "tax": 5273347000,
+     "nontax": 2736579000,
+     "grants": 600000000,
+     "revenue": 8609926000,
+     "current": 8012639000,
+     "pensions": 1370000000,
+     "interest": 1051500000,
+     "capital": 1242858000,
+     "expenditure": 9255497000,
+     "deficit_after": -645571000,
+     "deficit_before": -1245571000
+    },
+    "gdp_pct": {
+     "deficit_after": -2.0,
+     "deficit_before": -4.0
+    },
+    "source": "2020: 2020/جداول 2020 اكسل بعد التعديل/وزارات/M6.xls"
+   },
+   "reest": {
+    "values": {
+     "domestic": 7020902000,
+     "tax": 4798000000,
+     "nontax": 2222902000,
+     "grants": 803760000,
+     "revenue": 7824662000,
+     "current": 7968568000,
+     "pensions": 1370000000,
+     "interest": 1051500000,
+     "capital": 1070586000,
+     "expenditure": 9039154000,
+     "deficit_after": -1214492000,
+     "deficit_before": -2018252000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.9,
+     "deficit_before": -6.5
+    },
+    "source": "2020: 2020/جداول 2020 اكسل بعد التعديل/وزارات/M6.xls"
+   }
+  },
+  "2020": {
+   "actual": {
+    "values": {
+     "domestic": 6238048694,
+     "tax": 4958566491,
+     "nontax": 1279482203,
+     "grants": 790859602,
+     "revenue": 7028908296,
+     "current": 8388481070,
+     "pensions": 1570446477,
+     "interest": 1243360605,
+     "capital": 822845011,
+     "expenditure": 9211326081,
+     "deficit_after": -2182417785,
+     "deficit_before": -2973277387
+    },
+    "gdp_pct": {
+     "deficit_after": -7.0,
+     "deficit_before": -9.6
+    },
+    "source": "2022: 2022/الجداول اكسل/وزارات/06.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 7754000000,
+     "tax": 5651000000,
+     "nontax": 2103000000,
+     "grants": 806890000,
+     "revenue": 8560890000,
+     "current": 8470544656,
+     "pensions": 1554000000,
+     "interest": 1278000000,
+     "capital": 1136411344,
+     "expenditure": 9606956000,
+     "deficit_after": -1046066000,
+     "deficit_before": -1852956000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.2,
+     "deficit_before": -5.7
+    },
+    "source": "2021: 2021/جداول إكسل 2021/الوزارات/M6.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 6350000000,
+     "tax": 4938000000,
+     "nontax": 1412000000,
+     "grants": 851300000,
+     "revenue": 7201300000,
+     "current": 8416385000,
+     "pensions": 1554000000,
+     "interest": 1278000000,
+     "capital": 948410000,
+     "expenditure": 9364795000,
+     "deficit_after": -2163495000,
+     "deficit_before": -3014795000
+    },
+    "gdp_pct": {
+     "deficit_after": -7.1,
+     "deficit_before": -9.8
+    },
+    "source": "2021: 2021/جداول إكسل 2021/الوزارات/M6.xlsx"
+   }
+  },
+  "2021": {
+   "actual": {
+    "values": {
+     "domestic": 7324868330,
+     "tax": 5626874165,
+     "nontax": 1697994165,
+     "grants": 803308662,
+     "revenue": 8128176992,
+     "current": 8720604888,
+     "pensions": 1604999000,
+     "interest": 1403413427,
+     "capital": 1138215611,
+     "expenditure": 9858820499,
+     "deficit_after": -1730643507,
+     "deficit_before": -2533952169
+    },
+    "gdp_pct": {
+     "deficit_after": -5.3,
+     "deficit_before": -7.8
+    },
+    "source": "2023: 2023/الجداول الرئيسية اكسل 2023/وزارات/MN-06.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 7298000000,
+     "tax": 5390000000,
+     "nontax": 1908000000,
+     "grants": 839800000,
+     "revenue": 8137800000,
+     "current": 8808413000,
+     "pensions": 1612000000,
+     "interest": 1452000000,
+     "capital": 1299687000,
+     "expenditure": 10108100000,
+     "deficit_after": -1970300000,
+     "deficit_before": -2810100000
+    },
+    "gdp_pct": {
+     "deficit_after": -6.2,
+     "deficit_before": -8.8
+    },
+    "source": "2022: 2022/الجداول اكسل/وزارات/06.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 7301200000,
+     "tax": 5499200000,
+     "nontax": 1802000000,
+     "grants": 840000000,
+     "revenue": 8141200000,
+     "current": 8789617000,
+     "pensions": 1612000000,
+     "interest": 1452000000,
+     "capital": 1080090000,
+     "expenditure": 9869707000,
+     "deficit_after": -1728507000,
+     "deficit_before": -2568507000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.4,
+     "deficit_before": -8.0
+    },
+    "source": "2022: 2022/الجداول اكسل/وزارات/06.xlsx"
+   }
+  },
+  "2022": {
+   "actual": {
+    "values": {
+     "domestic": 8121860699,
+     "tax": 6047914961,
+     "nontax": 2073945738,
+     "grants": 792178564,
+     "revenue": 8914039263,
+     "current": 8954259705,
+     "pensions": 1638399554,
+     "interest": 1427671170,
+     "capital": 1512335457,
+     "expenditure": 10466595162,
+     "deficit_after": -1552555899,
+     "deficit_before": -2344734463
+    },
+    "gdp_pct": {
+     "deficit_after": -4.5,
+     "deficit_before": -6.8
+    },
+    "source": "2024: 2024/Excel/MIN/6.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 8064000000,
+     "tax": 6089000000,
+     "nontax": 1975000000,
+     "grants": 848000000,
+     "revenue": 8912000000,
+     "current": 9106590000,
+     "pensions": 1655000000,
+     "interest": 1428000000,
+     "capital": 1546392000,
+     "expenditure": 10652982000,
+     "deficit_after": -1740982000,
+     "deficit_before": -2588982000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.1,
+     "deficit_before": -7.6
+    },
+    "source": "2023: 2023/الجداول الرئيسية اكسل 2023/وزارات/MN-06.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 7938204000,
+     "tax": 5937000000,
+     "nontax": 2001204000,
+     "grants": 796000000,
+     "revenue": 8734204000,
+     "current": 9072471000,
+     "pensions": 1655000000,
+     "interest": 1428000000,
+     "capital": 1487529000,
+     "expenditure": 10560000000,
+     "deficit_after": -1825796000,
+     "deficit_before": -2621796000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.3,
+     "deficit_before": -7.6
+    },
+    "source": "2023: 2023/الجداول الرئيسية اكسل 2023/وزارات/MN-06.xlsx"
+   }
+  },
+  "2023": {
+   "actual": {
+    "values": {
+     "domestic": 8432118466,
+     "tax": 6184306512,
+     "nontax": 2247811954,
+     "grants": 711698873,
+     "revenue": 9143817339,
+     "current": 9626849893,
+     "pensions": 1660017761,
+     "interest": 1702848682,
+     "capital": 1377241088,
+     "expenditure": 11004090981,
+     "deficit_after": -1860273642,
+     "deficit_before": -2571972515
+    },
+    "gdp_pct": {
+     "deficit_after": -5.1,
+     "deficit_before": -7.1
+    },
+    "source": "2025: 2025/الجداول الرئيسية إكسل/الجداول الرئيسية وزارات/جدول رقم 6 .xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 8767000000,
+     "tax": 6633000000,
+     "nontax": 2134000000,
+     "grants": 802000000,
+     "revenue": 9569000000,
+     "current": 9839574000,
+     "pensions": 1641000000,
+     "interest": 1703000000,
+     "capital": 1591918000,
+     "expenditure": 11431492000,
+     "deficit_after": -1862492000,
+     "deficit_before": -2664492000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.0,
+     "deficit_before": -7.2
+    },
+    "source": "2024: 2024/Excel/MIN/6.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 8706000000,
+     "tax": 6576000000,
+     "nontax": 2130000000,
+     "grants": 752100000,
+     "revenue": 9458100000,
+     "current": 9788294000,
+     "pensions": 1641000000,
+     "interest": 1703000000,
+     "capital": 1547410000,
+     "expenditure": 11335704000,
+     "deficit_after": -1877604000,
+     "deficit_before": -2629704000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.2,
+     "deficit_before": -7.3
+    },
+    "source": "2024: 2024/Excel/MIN/6.xlsx"
+   }
+  },
+  "2024": {
+   "actual": {
+    "values": {
+     "domestic": 8734500149,
+     "tax": 6405133060,
+     "nontax": 2329367089,
+     "grants": 704570462,
+     "revenue": 9439070611,
+     "current": 10367901285,
+     "pensions": 1693315299,
+     "interest": 2078134706,
+     "capital": 1169569315,
+     "expenditure": 11537470600,
+     "deficit_after": -2098399989,
+     "deficit_before": -2802970451
+    },
+    "gdp_pct": {
+     "deficit_after": -5.0,
+     "deficit_before": -6.7
+    },
+    "source": "2026: 2026/الجداول الرئيسية اكسل/وزارات/6.xlsx"
+   },
+   "law": {
+    "values": {
+     "domestic": 9578800000,
+     "tax": 7249100000,
+     "nontax": 2329700000,
+     "grants": 723700000,
+     "revenue": 10302500000,
+     "current": 10641856000,
+     "pensions": 1699000000,
+     "interest": 2080000000,
+     "capital": 1729329000,
+     "expenditure": 12371185000,
+     "deficit_after": -2068685000,
+     "deficit_before": -2792385000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.5,
+     "deficit_before": -7.4
+    },
+    "source": "2025: 2025/الجداول الرئيسية إكسل/الجداول الرئيسية وزارات/جدول رقم 6 .xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 8618000000,
+     "tax": 6318000000,
+     "nontax": 2300000000,
+     "grants": 739490000,
+     "revenue": 9357490000,
+     "current": 10538152000,
+     "pensions": 1690400000,
+     "interest": 2080000000,
+     "capital": 1260177000,
+     "expenditure": 11798329000,
+     "deficit_after": -2440839000,
+     "deficit_before": -3180329000
+    },
+    "gdp_pct": {
+     "deficit_after": -6.5,
+     "deficit_before": -8.4
+    },
+    "source": "2025: 2025/الجداول الرئيسية إكسل/الجداول الرئيسية وزارات/جدول رقم 6 .xlsx"
+   }
+  },
+  "2025": {
+   "actual": {
+    "values": {
+     "domestic": 9312292780,
+     "tax": 6838924204,
+     "nontax": 2473368576,
+     "grants": 684002661,
+     "revenue": 9996295441,
+     "current": 10852162399,
+     "pensions": 1751380500,
+     "interest": 2180024982,
+     "capital": 1400419087,
+     "expenditure": 12252581486,
+     "deficit_after": -2256286045,
+     "deficit_before": -2940288706
+    },
+    "gdp_pct": {
+     "deficit_after": -5.2,
+     "deficit_before": -6.7
+    },
+    "source": "2027: جداول رئيسية وزارات 2027.pdf"
+   },
+   "law": {
+    "values": {
+     "domestic": 9498300000,
+     "tax": 7122500000,
+     "nontax": 2375800000,
+     "grants": 734380000,
+     "revenue": 10232680000,
+     "current": 11021751000,
+     "pensions": 1755000000,
+     "interest": 2200000000,
+     "capital": 1469010000,
+     "expenditure": 12490761000,
+     "deficit_after": -2258081000,
+     "deficit_before": -2992461000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.2,
+     "deficit_before": -6.8
+    },
+    "source": "2026: 2026/الجداول الرئيسية اكسل/وزارات/6.xlsx"
+   },
+   "reest": {
+    "values": {
+     "domestic": 9280270000,
+     "tax": 6901970000,
+     "nontax": 2378300000,
+     "grants": 734380000,
+     "revenue": 10014650000,
+     "current": 10902140000,
+     "pensions": 1745000000,
+     "interest": 2180000000,
+     "capital": 1370155000,
+     "expenditure": 12272295000,
+     "deficit_after": -2257645000,
+     "deficit_before": -2992025000
+    },
+    "gdp_pct": {
+     "deficit_after": -5.2,
+     "deficit_before": -6.8
+    },
+    "source": "2026: 2026/الجداول الرئيسية اكسل/وزارات/6.xlsx"
+   }
+  },
+  "2026": {
+   "law": {
+    "values": {
+     "domestic": 10196000000,
+     "tax": 7656000000,
+     "nontax": 2540000000,
+     "grants": 734900000,
+     "revenue": 10930900000,
+     "current": 11456480000,
+     "pensions": 1820000000,
+     "interest": 2260000000,
+     "capital": 1599645000,
+     "expenditure": 13056125000,
+     "deficit_after": -2125225000,
+     "deficit_before": -2860125000
+    },
+    "gdp_pct": {
+     "deficit_after": -4.6,
+     "deficit_before": -6.2
+    },
+    "source": "2027: جداول رئيسية وزارات 2027.pdf"
+   },
+   "reest": {
+    "values": {
+     "domestic": 9846400000,
+     "tax": 7200000000,
+     "nontax": 2646400000,
+     "grants": 850550000,
+     "revenue": 10696950000,
+     "current": 11306372000,
+     "pensions": 1820000000,
+     "interest": 2260000000,
+     "capital": 1450278000,
+     "expenditure": 12756650000,
+     "deficit_after": -2059700000,
+     "deficit_before": -2910250000
+    },
+    "gdp_pct": {
+     "deficit_after": -4.5,
+     "deficit_before": -6.3
+    },
+    "source": "2027: جداول رئيسية وزارات 2027.pdf"
+   }
+  },
+  "2027": {
+   "draft": {
+    "values": {
+     "domestic": 10925000000,
+     "tax": 8125000000,
+     "nontax": 2800000000,
+     "grants": 784270000,
+     "revenue": 11709270000,
+     "current": 12005217000,
+     "pensions": 1922000000,
+     "interest": 2360000000,
+     "capital": 1710253000,
+     "expenditure": 13715470000,
+     "deficit_after": -2006200000,
+     "deficit_before": -2790470000
+    },
+    "gdp_pct": {
+     "deficit_after": -4.1,
+     "deficit_before": -5.7
+    },
+    "source": "2027: جداول رئيسية وزارات 2027.pdf"
+   }
+  },
+  "2028": {
+   "indicative": {
+    "values": {
+     "domestic": 11527000000,
+     "tax": 8553000000,
+     "nontax": 2974000000,
+     "grants": 701950000,
+     "revenue": 12228950000,
+     "current": 12429331000,
+     "pensions": 2010000000,
+     "interest": 2455000000,
+     "capital": 1748246000,
+     "expenditure": 14177577000,
+     "deficit_after": -1948627000,
+     "deficit_before": -2650577000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.8,
+     "deficit_before": -5.2
+    },
+    "source": "2027: جداول رئيسية وزارات 2027.pdf"
+   }
+  },
+  "2029": {
+   "indicative": {
+    "values": {
+     "domestic": 12162000000,
+     "tax": 8995000000,
+     "nontax": 3167000000,
+     "grants": 658430000,
+     "revenue": 12820430000,
+     "current": 12832159000,
+     "pensions": 2103000000,
+     "interest": 2550000000,
+     "capital": 1753363000,
+     "expenditure": 14585522000,
+     "deficit_after": -1765092000,
+     "deficit_before": -2423522000
+    },
+    "gdp_pct": {
+     "deficit_after": -3.3,
+     "deficit_before": -4.5
+    },
+    "source": "2027: جداول رئيسية وزارات 2027.pdf"
+   }
+  }
+ }
+}

@@ -1,0 +1,41 @@
+/* تكبير الخط لوضوح القراءة بالعربية. ملف منفصل بالكامل.
+   للرجوع للأحجام السابقة: احذف السطر <link rel="stylesheet" href="assets/fonts.css"> من index.html.
+
+   القواعد: النص الأساسي 16.5px، الجداول 15px، ولا نص أصغر من 12.5px (عدا أرقام الرسم التاريخي 12px).
+   الأرقام الكبيرة والعناوين تكبر بنفس النسبة تقريباً (الجذر 17px بدل 16px). */
+html { font-size: 17px; }
+body { font-size: 16.5px; line-height: 1.75; }
+
+/* الجداول */
+.tbl td, .tbl th { font-size: 15px; }
+
+/* الحد الأدنى: كل ما كان أصغر من 12.5px */
+/* (البادئة body ترفع الأولوية فوق الأنماط التي تضيفها ملفات الإضافات بعد تحميل الصفحة) */
+body .brand-sub, body .tag, body .src, body .legend.inline li, body .col-labels span, body .tip,
+body .gh-stats span, body .gh-stats small, body .pname small, body .yrs small, body .lw, body .top10 small,
+body .tab small, body .cons-eq span, body .uh small, body #u-table .code, body .path-btn small,
+body .split ul, body .fam-limit em, body .fam-list li small, body .wl .fam, body .sec-legend { font-size: 12.5px; }
+body .split li[style] { font-size: 12.5px !important; }
+
+body .kpi-delta { font-size: 13.5px; }
+body .src { font-size: 13px; }
+body .bar-val small { font-size: 13px; }
+
+/* الرسم التاريخي: الأرقام فوق الأعمدة 12px، والرسم أعرض قليلاً حتى لا تتزاحم (يُمرَّر أفقياً على الموبايل) */
+body .col-val { font-size: 12px; }
+.col-labels b { font-size: 13.5px; }
+.chart-inner { min-width: 960px; }
+@media (max-width: 600px) {
+  body .col-val { font-size: 12px; }
+  .kpi-val { font-size: 1.6rem; }
+}
+
+/* الشريط العلوي يبقى بحجمه السابق حتى لا تنكسر القائمة إلى سطرين */
+.topnav a { font-size: 13.6px; white-space: nowrap; }
+.brand-title { font-size: 16px; }
+.official { font-size: 12.8px; }
+
+/* مع الخط الأكبر: منع عناصر قسم المحافظات من توسيع الصفحة على الموبايل */
+.gov-layout { grid-template-columns: 240px minmax(0, 1fr); }
+.gov-layout > * { min-width: 0; }
+@media (max-width: 980px) { .gov-layout { grid-template-columns: minmax(0, 1fr); } }

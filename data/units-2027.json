@@ -1,0 +1,700 @@
+{
+ "meta": {
+  "title": "موازنات الوحدات الحكومية للسنة المالية 2027",
+  "source": "دائرة الموازنة العامة — الجداول الرئيسية لموازنات الوحدات الحكومية 2027",
+  "source_file": "جداول رئيسية وحدات 2027.pdf",
+  "extracted_on": "2026-12-14",
+  "unit": "دينار"
+ },
+ "totals": {
+  "revenue": 1012245000,
+  "expenditure": 1868994000,
+  "balance": -856749000,
+  "current": 1159756000,
+  "capital": 709238000,
+  "to_treasury": 41500000,
+  "gov_support": 43394000
+ },
+ "consolidated_2027": {
+  "general_budget_expenditure": 13715470000,
+  "units_expenditure": 1868994000,
+  "less_gov_support": 43394000,
+  "expenditure": 15541070000,
+  "note": "نفقات القانونين بعد استبعاد الدعم الحكومي المحوّل من الموازنة العامة إلى الوحدات، لتجنّب احتسابه مرتين."
+ },
+ "history": {
+  "grants": {
+   "2029_ind": 83280000,
+   "2028_ind": 93598000,
+   "2027_est": 100862000,
+   "2026_reest": 84866000,
+   "2026_law": 98866000,
+   "2025_actual": 78916025
+  },
+  "gov_support": {
+   "2029_ind": 42745000,
+   "2028_ind": 42879000,
+   "2027_est": 43394000,
+   "2026_reest": 41048000,
+   "2026_law": 44005000,
+   "2025_actual": 40446000
+  },
+  "revenue": {
+   "2029_ind": 1095041000,
+   "2028_ind": 1111718000,
+   "2027_est": 1012245000,
+   "2026_reest": 990515000,
+   "2026_law": 1198547000,
+   "2025_actual": 940070407
+  },
+  "wages": {
+   "2029_ind": 338120000,
+   "2028_ind": 333480000,
+   "2027_est": 328944000,
+   "2026_reest": 311274000,
+   "2026_law": 322087000,
+   "2025_actual": 295463035
+  },
+  "interest_ext": {
+   "2029_ind": 36346000,
+   "2028_ind": 33217000,
+   "2027_est": 29732000,
+   "2026_reest": 30754000,
+   "2026_law": 30754000,
+   "2025_actual": 19200517
+  },
+  "interest_dom": {
+   "2029_ind": 368616000,
+   "2028_ind": 352639000,
+   "2027_est": 263202000,
+   "2026_reest": 315847000,
+   "2026_law": 315847000,
+   "2025_actual": 255281190
+  },
+  "current": {
+   "2029_ind": 1314785000,
+   "2028_ind": 1279192000,
+   "2027_est": 1159756000,
+   "2026_reest": 1179854000,
+   "2026_law": 1241765000,
+   "2025_actual": 1049243297
+  },
+  "capital": {
+   "2029_ind": 743627000,
+   "2028_ind": 726455000,
+   "2027_est": 709238000,
+   "2026_reest": 571169000,
+   "2026_law": 628286000,
+   "2025_actual": 501539121
+  },
+  "expenditure": {
+   "2029_ind": 2058412000,
+   "2028_ind": 2005647000,
+   "2027_est": 1868994000,
+   "2026_reest": 1751023000,
+   "2026_law": 1870051000,
+   "2025_actual": 1550782418
+  },
+  "deficit": {
+   "2029_ind": -963371000,
+   "2028_ind": -893929000,
+   "2027_est": -856749000,
+   "2026_reest": -760508000,
+   "2026_law": -671504000,
+   "2025_actual": -610712011
+  },
+  "surplus_to_treasury": {
+   "2029_ind": 55500000,
+   "2028_ind": 47000000,
+   "2027_est": 41500000,
+   "2026_reest": 56800000,
+   "2026_law": 51050000,
+   "2025_actual": 67979156
+  },
+  "domestic_borrowing": {
+   "2029_ind": 1533775000,
+   "2028_ind": 1051750000,
+   "2027_est": 1195250000,
+   "2026_reest": 1987750000,
+   "2026_law": 1997581000,
+   "2025_actual": 1367815732
+  }
+ },
+ "units": [
+  {
+   "code": "8102",
+   "name": "سلطة المياه",
+   "revenue": 96071000,
+   "expenditure": 448271000,
+   "balance": -352200000,
+   "current": 85971000,
+   "capital": 362300000,
+   "capital_sources": {
+    "internal": 213300000,
+    "gov": 0,
+    "loans": 85000000,
+    "grants": 64000000
+   },
+   "revenue_sources": {
+    "sales": 32000000,
+    "property": 71000,
+    "misc": 0,
+    "gov": 0,
+    "grants": 64000000
+   },
+   "to_treasury": 0,
+   "financing": 363200000,
+   "projects": 112
+  },
+  {
+   "code": "8155",
+   "name": "شركة الكهرباء الوطنية",
+   "revenue": -155700000,
+   "expenditure": 394955000,
+   "balance": -550655000,
+   "current": 320255000,
+   "capital": 74700000,
+   "capital_sources": {
+    "internal": 41600000,
+    "gov": 0,
+    "loans": 32000000,
+    "grants": 1100000
+   },
+   "revenue_sources": {
+    "sales": -156800000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 1100000
+   },
+   "to_treasury": 0,
+   "financing": 1227250000,
+   "projects": 16
+  },
+  {
+   "code": "8161",
+   "name": "شركة مياه الاردن (مياهنا)",
+   "revenue": 262112000,
+   "expenditure": 254794000,
+   "balance": 7318000,
+   "current": 224382000,
+   "capital": 30412000,
+   "capital_sources": {
+    "internal": 19950000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 10462000
+   },
+   "revenue_sources": {
+    "sales": 251150000,
+    "property": 500000,
+    "misc": 0,
+    "gov": 0,
+    "grants": 10462000
+   },
+   "to_treasury": 5000000,
+   "financing": 31715000,
+   "projects": 18
+  },
+  {
+   "code": "8113",
+   "name": "صندوق التأمين الصحي المدني",
+   "revenue": 197860000,
+   "expenditure": 195860000,
+   "balance": 2000000,
+   "current": 195560000,
+   "capital": 300000,
+   "capital_sources": {
+    "internal": 300000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 197860000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 2000000,
+   "projects": 1
+  },
+  {
+   "code": "8160",
+   "name": "شركة تطوير العقبة",
+   "revenue": 141107000,
+   "expenditure": 140107000,
+   "balance": 1000000,
+   "current": 61312000,
+   "capital": 78795000,
+   "capital_sources": {
+    "internal": 78795000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 48346000,
+    "property": 90101000,
+    "misc": 2660000,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 12000000,
+   "financing": 87614000,
+   "projects": 29
+  },
+  {
+   "code": "8144",
+   "name": "سلطة منطقة العقبة الاقتصادية الخاصة",
+   "revenue": 79017000,
+   "expenditure": 79017000,
+   "balance": 0,
+   "current": 45971000,
+   "capital": 33046000,
+   "capital_sources": {
+    "internal": 33046000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 37067000,
+    "property": 0,
+    "misc": 41950000,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 0,
+   "projects": 38
+  },
+  {
+   "code": "8166",
+   "name": "شركة السمرا لتوليد الكهرباء",
+   "revenue": 113837000,
+   "expenditure": 77224000,
+   "balance": 36613000,
+   "current": 46724000,
+   "capital": 30500000,
+   "capital_sources": {
+    "internal": 30500000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 113837000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 7000000,
+   "financing": 36613000,
+   "projects": 3
+  },
+  {
+   "code": "8172",
+   "name": "شركة مياه اليرموك",
+   "revenue": 60062000,
+   "expenditure": 71662000,
+   "balance": -11600000,
+   "current": 38987000,
+   "capital": 32675000,
+   "capital_sources": {
+    "internal": 17375000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 15300000
+   },
+   "revenue_sources": {
+    "sales": 44762000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 15300000
+   },
+   "to_treasury": 0,
+   "financing": 11600000,
+   "projects": 12
+  },
+  {
+   "code": "8162",
+   "name": "شركة مياه العقبة",
+   "revenue": 44254000,
+   "expenditure": 50224000,
+   "balance": -5970000,
+   "current": 39559000,
+   "capital": 10665000,
+   "capital_sources": {
+    "internal": 4665000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 6000000
+   },
+   "revenue_sources": {
+    "sales": 38254000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 6000000
+   },
+   "to_treasury": 0,
+   "financing": 18856000,
+   "projects": 12
+  },
+  {
+   "code": "8127",
+   "name": "مؤسسة الإذاعة والتلفزيون",
+   "revenue": 33609000,
+   "expenditure": 33609000,
+   "balance": 0,
+   "current": 23744000,
+   "capital": 9865000,
+   "capital_sources": {
+    "internal": 0,
+    "gov": 9865000,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 2400000,
+    "property": 0,
+    "misc": 0,
+    "gov": 31209000,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 0,
+   "projects": 11
+  },
+  {
+   "code": "8183",
+   "name": "شركة المجموعة الاردنية للمناطق الحرة والمناطق التنموية",
+   "revenue": 37037000,
+   "expenditure": 31114000,
+   "balance": 5923000,
+   "current": 17914000,
+   "capital": 13200000,
+   "capital_sources": {
+    "internal": 13200000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 29137000,
+    "property": 7900000,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 11000000,
+   "financing": 21763000,
+   "projects": 13
+  },
+  {
+   "code": "8129",
+   "name": "سلطة اقليم البترا التنموي السياحي",
+   "revenue": 29662000,
+   "expenditure": 28540000,
+   "balance": 1122000,
+   "current": 12810000,
+   "capital": 15730000,
+   "capital_sources": {
+    "internal": 11730000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 4000000
+   },
+   "revenue_sources": {
+    "sales": 25562000,
+    "property": 100000,
+    "misc": 0,
+    "gov": 0,
+    "grants": 4000000
+   },
+   "to_treasury": 0,
+   "financing": 1122000,
+   "projects": 28
+  },
+  {
+   "code": "8156",
+   "name": "الشركة العامة الاردنية للصوامع والتموين",
+   "revenue": 15500000,
+   "expenditure": 15059000,
+   "balance": 441000,
+   "current": 11259000,
+   "capital": 3800000,
+   "capital_sources": {
+    "internal": 3800000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 15500000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 3000000,
+   "financing": 21694000,
+   "projects": 2
+  },
+  {
+   "code": "8105",
+   "name": "المؤسسة العامة للإسكان والتطوير الحضري",
+   "revenue": 13347000,
+   "expenditure": 13347000,
+   "balance": 0,
+   "current": 4047000,
+   "capital": 9300000,
+   "capital_sources": {
+    "internal": 9300000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 11647000,
+    "property": 650000,
+    "misc": 1050000,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 4556000,
+   "projects": 10
+  },
+  {
+   "code": "8154",
+   "name": "شركة البريد الاردني",
+   "revenue": 11900000,
+   "expenditure": 10700000,
+   "balance": 1200000,
+   "current": 10450000,
+   "capital": 250000,
+   "capital_sources": {
+    "internal": 250000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 9900000,
+    "property": 0,
+    "misc": 0,
+    "gov": 2000000,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 1200000,
+   "projects": 1
+  },
+  {
+   "code": "8176",
+   "name": "الهيئة المستقلة للانتخاب",
+   "revenue": 5320000,
+   "expenditure": 5320000,
+   "balance": 0,
+   "current": 4920000,
+   "capital": 400000,
+   "capital_sources": {
+    "internal": 0,
+    "gov": 400000,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 0,
+    "property": 0,
+    "misc": 0,
+    "gov": 5320000,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 0,
+   "projects": 1
+  },
+  {
+   "code": "8157",
+   "name": "شركة بورصة عمان",
+   "revenue": 6450000,
+   "expenditure": 4344000,
+   "balance": 2106000,
+   "current": 3294000,
+   "capital": 1050000,
+   "capital_sources": {
+    "internal": 1050000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 6450000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 1000000,
+   "financing": 3551000,
+   "projects": 1
+  },
+  {
+   "code": "8114",
+   "name": "الخط الحديدي الحجازي الأردني",
+   "revenue": 3545000,
+   "expenditure": 3129000,
+   "balance": 416000,
+   "current": 2429000,
+   "capital": 700000,
+   "capital_sources": {
+    "internal": 700000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 2675000,
+    "property": 870000,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 1841000,
+   "projects": 1
+  },
+  {
+   "code": "8184",
+   "name": "المركز الوطني لمكافحة الأوبئة والأمراض السارية",
+   "revenue": 3020000,
+   "expenditure": 3020000,
+   "balance": 0,
+   "current": 2220000,
+   "capital": 800000,
+   "capital_sources": {
+    "internal": 0,
+    "gov": 800000,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 0,
+    "property": 0,
+    "misc": 0,
+    "gov": 3020000,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 0,
+   "projects": 1
+  },
+  {
+   "code": "8122",
+   "name": "صندوق التنمية والتشغيل",
+   "revenue": 5718000,
+   "expenditure": 2952000,
+   "balance": 2766000,
+   "current": 2852000,
+   "capital": 100000,
+   "capital_sources": {
+    "internal": 100000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 10000,
+    "property": 5708000,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 3166000,
+   "projects": 1
+  },
+  {
+   "code": "8158",
+   "name": "مركز إيداع الأوراق المالية",
+   "revenue": 4472000,
+   "expenditure": 2751000,
+   "balance": 1721000,
+   "current": 2251000,
+   "capital": 500000,
+   "capital_sources": {
+    "internal": 500000,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 4472000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 2000000,
+   "financing": 7422000,
+   "projects": 1
+  },
+  {
+   "code": "8173",
+   "name": "المحكمة الدستورية",
+   "revenue": 1845000,
+   "expenditure": 1845000,
+   "balance": 0,
+   "current": 1695000,
+   "capital": 150000,
+   "capital_sources": {
+    "internal": 0,
+    "gov": 150000,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 0,
+    "property": 0,
+    "misc": 0,
+    "gov": 1845000,
+    "grants": 0
+   },
+   "to_treasury": 0,
+   "financing": 0,
+   "projects": 1
+  },
+  {
+   "code": "8115",
+   "name": "صندوق توفير البريد",
+   "revenue": 2200000,
+   "expenditure": 1150000,
+   "balance": 1050000,
+   "current": 1150000,
+   "capital": 0,
+   "capital_sources": {
+    "internal": 0,
+    "gov": 0,
+    "loans": 0,
+    "grants": 0
+   },
+   "revenue_sources": {
+    "sales": 2200000,
+    "property": 0,
+    "misc": 0,
+    "gov": 0,
+    "grants": 0
+   },
+   "to_treasury": 500000,
+   "financing": 6972000,
+   "projects": 0
+  }
+ ]
+}

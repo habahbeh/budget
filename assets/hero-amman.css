@@ -1,0 +1,14 @@
+/* تجربة صورة الرأس: عمّان ليلاً بدل مبنى مجلس الأمة.
+   للرجوع: احذف السطر <link rel="stylesheet" href="assets/hero-amman.css"> من index.html. */
+.hero {
+  background:
+    linear-gradient(to left, rgba(12,58,65,.95) 0%, rgba(12,58,65,.82) 42%, rgba(12,58,65,.45) 100%),
+    linear-gradient(180deg, rgba(12,58,65,0) 45%, var(--primary) 100%),
+    url('hero-amman.jpg') center 60% / cover no-repeat,
+    var(--primary-d);
+}
+@media (max-width: 700px) {
+  .hero { background:
+    linear-gradient(180deg, rgba(12,58,65,.88) 0%, rgba(12,58,65,.92) 50%, var(--primary) 100%),
+    url('hero-amman.jpg') center top / cover no-repeat, var(--primary-d); }
+}
